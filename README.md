@@ -575,7 +575,7 @@ MIT License - Proyek akademik untuk Universitas Islam Indonesia, Fakultas Teknol
 
 - **Zulfani Syfa Raudhatul Jannah** (24523259)
 - **Mohammad Rizky Hidayat** (24523091)
-- **Aditya Fajar Aritama** (24523xxx)
+- **Aditya Fajar Aritama** (24523163)
 
 **Pembimbing/Sponsor:** KHOLID HARYONO, S.T., M.KOM.
 
